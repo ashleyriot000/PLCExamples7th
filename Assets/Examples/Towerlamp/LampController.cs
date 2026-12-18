@@ -21,7 +21,7 @@ public class LampController : MonoBehaviour
         }
     }
 
-    private void Start()
+    private void Awake()
     {
         if(meshRenderer == null)
             meshRenderer = GetComponent<MeshRenderer>();
