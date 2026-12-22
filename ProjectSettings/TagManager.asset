@@ -7,6 +7,7 @@ TagManager:
   - Red
   - Green
   - Blue
+  - Dog
   layers:
   - Default
   - TransparentFX
