@@ -274,7 +274,7 @@ public class ServoAmp : MonoBehaviour
             transform.localPosition.x * 1000f : transform.localRotation.eulerAngles.x;
 
         //물리적인 위치 알아내기
-        currentPulse = PhysToPulse(startPos);
+        currentPulse = PhysToPulse(-startPos);
         internalTarget_Unit = PulseToUnit(currentPulse);
         homeOffset_Unit = 0f;
     }
@@ -404,11 +404,12 @@ public class ServoAmp : MonoBehaviour
             float startPos = (ampType == AmpType.Linear) ?
                 transform.localPosition.x * 1000f : transform.localRotation.eulerAngles.x;
             //물리적인 위치 알아내기
-            currentPulse = PhysToPulse(startPos);
+            currentPulse = PhysToPulse(-startPos);
             internalTarget_Unit = PulseToUnit(currentPulse);
             homeOffset_Unit = internalTarget_Unit;
-
             ApplyPhysics(internalTarget_Unit);
+            GetCurrentUnit = internalTarget_Unit - homeOffset_Unit;
+            GetCurrentPulse = PhysToPulse(internalTarget_Unit);
         }
         else
         {
