@@ -2,15 +2,22 @@ using UnityEngine;
 
 public class GentryController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public Animator anim;
+
+    private void Start()
     {
-        
+        if(anim == null)
+            anim = GetComponent<Animator>();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void StartOPR()
     {
-        
+        anim.SetTrigger("OPR");
+    }
+
+    public void StartPositioning(int positionNum)
+    {
+        anim.SetTrigger("Positioning");
+        anim.SetInteger("PID", positionNum);
     }
 }
