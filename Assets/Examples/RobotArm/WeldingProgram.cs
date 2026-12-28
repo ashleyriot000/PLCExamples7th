@@ -9,7 +9,6 @@ public class WeldingProgram : OfflineProgram
         this.MoveJ(waypoints[0]);
     }
 
-
     public void Program1()
     {
         //용접툴 위치로 이동
@@ -47,6 +46,31 @@ public class WeldingProgram : OfflineProgram
 
     public void Program2()
     {
+        this.MoveJ(waypoints[10]);
+        this.Connect(true);
+        this.Wait(500);
 
+
+        this.MoveL(waypoints[12]);
+        this.Action(true, 300);
+        this.MoveL(waypoints[13]);
+        this.MoveL(waypoints[14]);
+        this.MoveL(waypoints[15]);
+        this.MoveL(waypoints[16]);
+        this.Action(false, 300);
+
+        this.MoveL(waypoints[15]);
+        this.Action(false, 1000);
+
+        this.MoveL(waypoints[16]);
+        this.Action(true, 300);
+
+        this.MoveL(waypoints[15]);
+        this.MoveL(waypoints[14]);
+        this.MoveL(waypoints[13]);
+        this.MoveL(waypoints[12]);
+        this.Action(false);
+
+        this.MoveJ(waypoints[0]);
     }
 }
