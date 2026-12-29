@@ -12,6 +12,7 @@ public class CubeSpawner : MonoBehaviour
 
     private float nextSpawnTime = 0f;
     private int[] _rates;
+    private float _passedTime;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -55,10 +56,11 @@ public class CubeSpawner : MonoBehaviour
 
     private void Update()
     {
+        _passedTime += Time.deltaTime;
         if (triggerList.Count > 0)
             return;
 
-        if (nextSpawnTime > Time.time)
+        if (nextSpawnTime > _passedTime)
             return;
 
         //랜덤 숫자 뽑기.
@@ -69,7 +71,7 @@ public class CubeSpawner : MonoBehaviour
             if(result < _rates[i])
             {
                 Instantiate<GameObject>(prefabs[i], transform.position, transform.localRotation);
-                nextSpawnTime = Time.time + spawnDelay;
+                nextSpawnTime = _passedTime + spawnDelay;
                 break;
             }
         }
