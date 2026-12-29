@@ -1230,6 +1230,60 @@ Transform:
   - {fileID: 7823694314360246851}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1192495057
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1192495059}
+  - component: {fileID: 1192495058}
+  m_Layer: 0
+  m_Name: Requester
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1192495058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192495057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f7c8ffef7e50b64a8c14b114217765b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MXRequester
+  _capacity: 100
+  _stationNumber: 0
+  _password: 
+  _useAutoConnect: 1
+  _maxWriteBatchSize: 64
+  _maxWritesPerCycle: 1024
+  _maxResultsPerFrame: 128
+  _debugCommunication: 0
+  _debugLogIntervalMs: 1000
+  _scanCounterAddress: 
+--- !u!4 &1192495059
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192495057}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.3521, y: 0.75346, z: 0.39656}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1231634416
 GameObject:
   m_ObjectHideFlags: 0
@@ -2581,6 +2635,7 @@ GameObject:
   - component: {fileID: 4793865580021436803}
   - component: {fileID: 1735487996171743581}
   - component: {fileID: 7736318304409271072}
+  - component: {fileID: 7736318304409271073}
   m_Layer: 0
   m_Name: Red
   m_TagString: Untagged
@@ -2949,7 +3004,6 @@ GameObject:
   - component: {fileID: 2798747009305855852}
   - component: {fileID: 1259035401328511177}
   - component: {fileID: 3935030410224024579}
-  - component: {fileID: 3935030410224024580}
   m_Layer: 0
   m_Name: KombiSIGN 71
   m_TagString: Untagged
@@ -3130,6 +3184,7 @@ GameObject:
   - component: {fileID: 2925391041582865095}
   - component: {fileID: 2476183298605502768}
   - component: {fileID: 3985906237693570136}
+  - component: {fileID: 3985906237693570137}
   m_Layer: 0
   m_Name: Green
   m_TagString: Untagged
@@ -3343,21 +3398,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &3935030410224024580
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3286771479062814166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 17b04a5c6a9b8a148a31eb2a4ab96780, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LampConnector
-  green: {fileID: 3985906237693570136}
-  yellow: {fileID: 7909325375426420605}
-  red: {fileID: 7736318304409271072}
 --- !u!33 &3939669552213419102
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -3395,6 +3435,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LampController
   meshRenderer: {fileID: 0}
+--- !u!114 &3985906237693570137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3627782042927344578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03206cc528bf28b4dabdfe54b27364d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LampConnect
+  lampAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 1
+    label: 
+    address: Y20
+    description: 
+    comment: "\uADF8\uB9B0\uB7A8\uD504\n\n\n"
+  controller: {fileID: 3985906237693570136}
 --- !u!4 &4024233217210093043
 Transform:
   m_ObjectHideFlags: 0
@@ -4482,6 +4543,7 @@ GameObject:
   - component: {fileID: 7909325375426420604}
   - component: {fileID: 7398252379490051073}
   - component: {fileID: 7909325375426420605}
+  - component: {fileID: 7909325375426420606}
   m_Layer: 0
   m_Name: Yellow
   m_TagString: Untagged
@@ -5449,6 +5511,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LampController
   meshRenderer: {fileID: 0}
+--- !u!114 &7736318304409271073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2301823855976166541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03206cc528bf28b4dabdfe54b27364d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LampConnect
+  lampAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 1
+    label: 
+    address: Y22
+    description: 
+    comment: "\uB808\uB4DC\uB7A8\uD504\n\n\n"
+  controller: {fileID: 7736318304409271072}
 --- !u!4 &7823694314360246851
 Transform:
   m_ObjectHideFlags: 0
@@ -5505,6 +5588,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LampController
   meshRenderer: {fileID: 0}
+--- !u!114 &7909325375426420606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6044097368920261441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03206cc528bf28b4dabdfe54b27364d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LampConnect
+  lampAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 1
+    label: 
+    address: Y21
+    description: 
+    comment: "\uB178\uB791\uB7A8\uD504\n\n\n"
+  controller: {fileID: 7909325375426420605}
 --- !u!215 &8023301004727955363
 ReflectionProbe:
   m_ObjectHideFlags: 0
@@ -6253,3 +6357,4 @@ SceneRoots:
   - {fileID: 2798747009305855852}
   - {fileID: 236922953}
   - {fileID: 480591607}
+  - {fileID: 1192495059}
