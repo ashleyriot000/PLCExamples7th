@@ -4,6 +4,7 @@ using UnityEngine;
 public class CubeSpawner : MonoBehaviour
 {
     public GameObject[] prefabs;
+    public Transform instantSpawnPosition;
     public int[] spawnRates;
     public float startSpawnTime = 2f;
     public float spawnDelay = 5f;
@@ -72,6 +73,22 @@ public class CubeSpawner : MonoBehaviour
             {
                 Instantiate<GameObject>(prefabs[i], transform.position, transform.localRotation);
                 nextSpawnTime = _passedTime + spawnDelay;
+                break;
+            }
+        }
+    }
+
+
+    public void InstantSpawn()
+    {
+        //랜덤 숫자 뽑기.
+        int result = Random.Range(0, _rates[_rates.Length - 1]);
+        //가중치 적용해서 뽑기.
+        for (int i = 0; i < _rates.Length; i++)
+        {
+            if (result < _rates[i])
+            {
+                Instantiate<GameObject>(prefabs[i], instantSpawnPosition.position, instantSpawnPosition.localRotation);              
                 break;
             }
         }
