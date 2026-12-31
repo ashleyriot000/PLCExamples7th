@@ -14207,8 +14207,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1622481457}
   m_HandleRect: {fileID: 1622481456}
   m_Direction: 0
-  m_Value: 1
-  m_Size: 0.9999999
+  m_Value: 0
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -16595,6 +16595,7 @@ GameObject:
   m_Component:
   - component: {fileID: 543450651666790066}
   - component: {fileID: 919132148001008649}
+  - component: {fileID: 919132148001008650}
   m_Layer: 0
   m_Name: PBR100_X
   m_TagString: Untagged
@@ -16629,6 +16630,295 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &919132148001008650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 919132148001008648}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6923c1eb149832e4ea949adda3db40f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CartecianRobotConnector
+  axisX: {fileID: 0}
+  axisY: {fileID: 0}
+  axisZ: {fileID: 0}
+  manager: {fileID: 0}
+  feedbackTime: 0.3
+  plcReadyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: PLC Ready
+    comment: 
+  moduleReadyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: Module Ready
+    comment: 
+  servoAllOnAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: Servo All On
+    comment: 
+  servoAllReadyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: Servo All Ready
+    comment: 
+  axisXJogFWDAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 JOG \uC804\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisXJogRVSAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 JOG \uD6C4\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisYJogFWDAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 JOG \uC804\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisYJogRVSAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 JOG \uD6C4\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisZJogFWDAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 JOG \uC804\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisZJogRVSAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 JOG \uD6C4\uC9C4 \uC2E0\uD638"
+    comment: 
+  axisXPosAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uC2E0\uD638"
+    comment: 
+  axisYPosAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uC2E0\uD638"
+    comment: 
+  axisZPosAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uC2E0\uD638"
+    comment: 
+  axisXPosNumAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uBC88\uD638"
+    comment: 
+  axisYPosNumAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uBC88\uD638"
+    comment: 
+  axisZPosNumAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uC704\uCE58\uACB0\uC815 \uAE30\uB3D9 \uBC88\uD638"
+    comment: 
+  axisXStopAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uC815\uC9C0 \uC2E0\uD638"
+    comment: 
+  axisYStopAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uC815\uC9C0 \uC2E0\uD638"
+    comment: 
+  axisZStopAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uC815\uC9C0 \uC2E0\uD638"
+    comment: 
+  axisXRstAddres:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uB9AC\uC14B \uC2E0\uD638"
+    comment: 
+  axisYRstAddres:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uB9AC\uC14B \uC2E0\uD638"
+    comment: 
+  axisZRstAddres:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uB9AC\uC14B \uC2E0\uD638"
+    comment: 
+  axisXReceivedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uAE30\uB3D9 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
+  axisYReceivedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uAE30\uB3D9 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
+  axisZReceivedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uAE30\uB3D9 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
+  axisXBusyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 BUSY \uD53C\uB4DC\uBC31"
+    comment: 
+  axisYBusyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 BUSY \uD53C\uB4DC\uBC31"
+    comment: 
+  axisZBusyAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 BUSY \uD53C\uB4DC\uBC31"
+    comment: 
+  axisXErrorAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 ERROR \uD53C\uB4DC\uBC31"
+    comment: 
+  axisYErrorAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 ERROR \uD53C\uB4DC\uBC31"
+    comment: 
+  axisZErrorAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 ERROR \uD53C\uB4DC\uBC31"
+    comment: 
+  axisXCompletedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "X\uCD95 \uC704\uCE58 \uACB0\uC815 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
+  axisYCompletedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Y\uCD95 \uC704\uCE58 \uACB0\uC815 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
+  axisZCompletedAddress:
+    useDevice: 1
+    useDoubleWord: 0
+    isLocked: 0
+    label: 
+    address: 
+    description: "Z\uCD95 \uC704\uCE58 \uACB0\uC815 \uC644\uB8CC \uD53C\uB4DC\uBC31"
+    comment: 
 --- !u!4 &993590995523026187
 Transform:
   m_ObjectHideFlags: 0
